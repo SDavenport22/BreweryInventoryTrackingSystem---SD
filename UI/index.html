@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Brewing Batch</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="sidebar">
+        <h2>Menu</h2>
+
+        <ul>
+            <li>Home</li>
+            <li>Inventory</li>
+            <li>Recipes</li>
+            <li>Brewing Batches</li>
+            <li>Brewing Schedule</li>
+            <li>Sales</li>
+            <li>Administration</li>
+        </ul>
+    </div>
+
+    <div class="content">
+
+        <h1>Create Brewing Batch</h1>
+
+        <div class="form-group">
+            <label>Recipe:</label>
+            <select>
+                <option>Pale Ale</option>
+                <option>IPA</option>
+                <option>Stout</option>
+            </select>
+        </div>
+
+        <div class="form-group">
+            <label>Batch Size (Barrels):</label>
+            <input type="number">
+        </div>
+
+        <div class="form-group">
+            <label>Brewing Date:</label>
+            <input type="date">
+        </div>
+
+        <h2>Ingredient Requirements</h2>
+
+        <table>
+            <tr>
+                <th>Ingredient Name</th>
+                <th>Quantity Required</th>
+                <th>Quantity On Hand</th>
+                <th>Status</th>
+            </tr>
+
+            <tr>
+                <td>Pale Malt</td>
+                <td>50 lbs</td>
+                <td>140 lbs</td>
+                <td>Available</td>
+            </tr>
+
+            <tr>
+                <td>Cascade Hops</td>
+                <td>5 lbs</td>
+                <td>2 lbs</td>
+                <td>Low Inventory</td>
+            </tr>
+
+            <tr>
+                <td>Ale Yeast</td>
+                <td>2 Packs</td>
+                <td>3 Packs</td>
+                <td>Available</td>
+            </tr>
+        </table>
+
+        <div class="buttons">
+            <button>Schedule Batch</button>
+            <button>Cancel</button>
+        </div>
+
+        <div class="sticky-note">
+            Should estimated completion dates be displayed?
+        </div>
+
+        <div class="sticky-note">
+            Should low inventory automatically generate purchase requests?
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
